@@ -10,15 +10,15 @@
 
 <body>
 
-    <h1>🔥 BOOTCAMP PHP - FUNZIONI DALL'INFERNO 🔥</h1>
+    <h1>PHP Functions Bootcamp</h1>
     <div class="intro">
         <p>Impara le basi delle funzioni PHP e della manipolazione degli array attraverso esercizi progressivi!</p>
         <p>
-            <a href="bootcamp2.php" style="color: #1a202c; text-decoration: underline; font-weight: 600;">Vai al Bootcamp 2 →</a> |
-            <a href="quiz.php" style="color: #1a202c; text-decoration: underline; font-weight: 600;">📝 Vai ai Quiz</a>
+            <a href="bootcamp2.php">Bootcamp 2: Laravel & OOP →</a> |
+            <a href="quiz.php">Practice Quiz</a>
         </p>
     </div> <!-- ========== LIVELLO 1: BASI ========== -->
-    <h2>📗 LIVELLO 1 - LE BASI (Warm-up)</h2>
+    <h2>Level 1: Fundamentals</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -152,7 +152,7 @@ echo $risultato;
     </div>
 
     <!-- ========== LIVELLO 2: TIPO HINTING ========== -->
-    <h2>📘 LIVELLO 2 - TYPE HINTING (Si inizia a fare sul serio)</h2>
+    <h2>Level 2: Type Hinting</h2>
     <div>
         💡 Perché tipizzare?
         ✅ VANTAGGI:
@@ -277,7 +277,7 @@ function èMaggiore(int $a, int $b): bool
     </div>
 
     <!-- ========== LIVELLO 3: PARAMETRI OPZIONALI E DEFAULT ========== -->
-    <h2>📙 LIVELLO 3 - PARAMETRI OPZIONALI (Qui serve concentrazione)</h2>
+    <h2>Level 3: Optional Parameters</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -395,7 +395,7 @@ echo calcolaPrezzo(100, 10);
     </div>
 
     <!-- ========== LIVELLO 4: ARRAY COME PARAMETRI ========== -->
-    <h2>📕 LIVELLO 4 - ARRAY E FUNZIONI (Ora si suda davvero)</h2>
+    <h2>Level 4: Arrays & Functions</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -491,7 +491,7 @@ echo calcolaPrezzo(100, 10);
     </div>
 
     <!-- ========== LIVELLO 5: ARRAY ASSOCIATIVI ========== -->
-    <h2>📔 LIVELLO 5 - ARRAY ASSOCIATIVI (Boss Level)</h2>
+    <h2>Level 5: Associative Arrays</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -554,7 +554,7 @@ echo calcolaPrezzo(100, 10);
     </div>
 
     <!-- ========== LIVELLO 6: FUNZIONI AVANZATE ========== -->
-    <h2>📓 LIVELLO 6 - FUNZIONI AVANZATE (Final Boss)</h2>
+    <h2>Level 6: Advanced Functions</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -642,7 +642,7 @@ echo calcolaPrezzo(100, 10);
     </div>
 
     <hr>
-    <h2>🏆 CHALLENGE FINALE - IL BOSS FINALE</h2>
+    <h2>Final Challenge: Student Management System</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -683,7 +683,7 @@ echo calcolaPrezzo(100, 10);
 
     <hr>
     <div class="final-message">
-        💪 Hai completato tutti gli esercizi? SEI UN MOSTRO! 💪
+        Congratulations on completing all exercises. You've mastered PHP functions!
     </div>
 </body>
 

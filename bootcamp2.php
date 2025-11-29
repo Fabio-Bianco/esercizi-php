@@ -10,17 +10,17 @@
 
 <body>
           
-    <h1>🚀 BOOTCAMP 2 - LARAVEL & PHP AVANZATO 🚀</h1>
+    <h1>Laravel & Advanced PHP Bootcamp</h1>
     <div class="intro">
-        <p>Livello successivo! Impara Laravel, OOP e i concetti avanzati di PHP attraverso teoria ed esercizi pratici!</p>
+        <p>Master Laravel framework and advanced PHP concepts including OOP, Eloquent ORM, Blade templates, and practical implementations.</p>
         <p>
-            <a href="bootcamp.php" style="color: #1a202c; text-decoration: underline; font-weight: 600;">← Bootcamp 1</a> |
-            <a href="quiz.php" style="color: #1a202c; text-decoration: underline; font-weight: 600;">📝 Vai ai Quiz</a>
+            <a href="bootcamp.php">← Bootcamp 1: PHP Functions</a> |
+            <a href="quiz.php">Practice Quiz</a>
         </p>
     </div>
 
     <!-- ========== SEZIONE 1: PHP ORIENTATO AGLI OGGETTI (OOP) ========== -->
-    <h2>📦 SEZIONE 1 - PHP OOP (Object Oriented Programming)</h2>
+    <h2>Section 1: Object-Oriented Programming</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -85,7 +85,7 @@
     </div>
 
     <!-- ========== SEZIONE 2: LARAVEL FONDAMENTI ========== -->
-    <h2>🔥 SEZIONE 2 - LARAVEL FONDAMENTI</h2>
+    <h2>Section 2: Laravel Fundamentals</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -156,7 +156,7 @@
     </div>
 
     <!-- ========== SEZIONE 3: ELOQUENT ORM ========== -->
-    <h2>💾 SEZIONE 3 - ELOQUENT ORM (Database)</h2>
+    <h2>Section 3: Eloquent ORM</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -226,7 +226,7 @@
     </div>
 
     <!-- ========== SEZIONE 4: BLADE TEMPLATES ========== -->
-    <h2>🎨 SEZIONE 4 - BLADE TEMPLATES</h2>
+    <h2>Section 4: Blade Templates</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -334,7 +334,7 @@
     </div>
 
     <!-- ========== SEZIONE 5: ESERCIZI PRATICI LARAVEL ========== -->
-    <h2>💪 SEZIONE 5 - ESERCIZI PRATICI LARAVEL</h2>
+    <h2>Section 5: Practical Laravel Exercises</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">

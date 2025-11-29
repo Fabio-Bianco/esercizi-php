@@ -10,17 +10,17 @@
 
 <body>
 
-    <h1>📝 QUIZ PHP & LARAVEL - PREPARAZIONE ESAME 📝</h1>
+    <h1>PHP & Laravel Assessment Quiz</h1>
     <div class="intro">
-        <p>Metti alla prova le tue conoscenze su PHP e Laravel! Clicca sulle risposte per vedere se sono corrette.</p>
+        <p>Test your knowledge of PHP and Laravel fundamentals through multiple-choice questions. Click on answers to reveal explanations.</p>
         <p>
-            <a href="bootcamp.php" style="color: #1a202c; text-decoration: underline; font-weight: 600;"> Bootcamp 1</a> |
-            <a href="bootcamp2.php" style="color: #1a202c; text-decoration: underline; font-weight: 600;">Bootcamp 2 </a>
+            <a href="bootcamp.php">← Bootcamp 1: PHP Functions</a> |
+            <a href="bootcamp2.php">Bootcamp 2: Laravel & OOP →</a>
         </p>
     </div>
 
     <!-- ========== SEZIONE PHP BASE ========== -->
-    <h2>📗 SEZIONE 1 - PHP FONDAMENTI</h2>
+    <h2>Section 1: PHP Fundamentals</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -148,7 +148,7 @@
     </div>
 
     <!-- ========== SEZIONE PHP OOP ========== -->
-    <h2>📘 SEZIONE 2 - PHP ORIENTATO AGLI OGGETTI</h2>
+    <h2>Section 2: Object-Oriented PHP</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -251,7 +251,7 @@
     </div>
 
     <!-- ========== SEZIONE LARAVEL ROUTING ========== -->
-    <h2>📙 SEZIONE 3 - LARAVEL ROUTING</h2>
+    <h2>Section 3: Laravel Routing</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -354,7 +354,7 @@
     </div>
 
     <!-- ========== SEZIONE ELOQUENT ORM ========== -->
-    <h2>📕 SEZIONE 4 - ELOQUENT ORM</h2>
+    <h2>Section 4: Eloquent ORM</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -482,7 +482,7 @@
     </div>
 
     <!-- ========== SEZIONE BLADE ========== -->
-    <h2>📔 SEZIONE 5 - BLADE TEMPLATES</h2>
+    <h2>Section 5: Blade Templates</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -610,7 +610,7 @@
     </div>
 
     <!-- ========== SEZIONE ARTISAN & MIGRATIONS ========== -->
-    <h2>📓 SEZIONE 6 - ARTISAN & MIGRATIONS</h2>
+    <h2>Section 6: Artisan & Migrations</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -713,7 +713,7 @@
     </div>
 
     <!-- ========== SEZIONE MIDDLEWARE & VALIDATION ========== -->
-    <h2>🔐 SEZIONE 7 - MIDDLEWARE & VALIDATION</h2>
+    <h2>Section 7: Middleware & Validation</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -816,7 +816,7 @@
     </div>
 
     <!-- ========== SEZIONE AVANZATA ========== -->
-    <h2>🚀 SEZIONE 8 - CONCETTI AVANZATI</h2>
+    <h2>Section 8: Advanced Concepts</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -945,8 +945,8 @@
 
     <hr>
     <div class="final-message">
-        🎯 <strong>Complimenti!</strong> Hai completato il quiz di preparazione! 🎯
-        <p style="margin-top: 15px;">💪 Buona fortuna per l'esame di martedì! 💪</p>
+        <strong>Quiz Completed!</strong> You have successfully answered all questions.
+        <p style="margin-top: 12px;">Review the explanations to reinforce your understanding of PHP and Laravel concepts.</p>
     </div>
 
     <script>

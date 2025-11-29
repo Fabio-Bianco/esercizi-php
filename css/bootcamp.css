@@ -1,235 +1,344 @@
+/* ========================================
+   Professional Learning Platform Styles
+   Inspired by W3Schools & MDN Documentation
+   ======================================== */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 40px 20px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    min-height: 100vh;
-    line-height: 1.7;
-    color: #2c3e50;
+:root {
+    --primary-blue: #0969da;
+    --text-primary: #24292f;
+    --text-secondary: #57606a;
+    --border-color: #d0d7de;
+    --bg-primary: #ffffff;
+    --bg-secondary: #f6f8fa;
+    --success-bg: #dafbe1;
+    --success-border: #1a7f37;
+    --warning-bg: #fff8c5;
+    --warning-border: #7d4e00;
+    --error-bg: #ffebe9;
+    --error-border: #cf222e;
+    --code-bg: #f6f8fa;
 }
 
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* ========== Typography ========== */
+
 h1 {
-    color: #fff;
-    text-align: center;
-    font-size: 2.8em;
-    font-weight: 700;
-    margin-bottom: 15px;
-    text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
-    letter-spacing: -0.5px;
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-primary);
+    font-size: 2rem;
+    font-weight: 600;
+    padding: 24px 32px;
+    margin: 0 0 0 0;
 }
 
 h2 {
-    color: #fff;
-    background: rgba(255, 255, 255, 0.15);
-    backdrop-filter: blur(10px);
-    padding: 20px 30px;
-    margin: 60px 0 35px 0;
-    border-radius: 12px;
-    font-size: 1.9em;
+    background: var(--bg-primary);
+    border-left: 4px solid var(--primary-blue);
+    color: var(--text-primary);
+    font-size: 1.5rem;
     font-weight: 600;
-    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2);
-    border-left: 5px solid rgba(255, 255, 255, 0.4);
+    margin: 32px 16px 24px;
+    padding: 16px 24px;
+    border-radius: 6px;
+    border-top: 1px solid var(--border-color);
+    border-right: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
 }
 
-ul {
-    list-style-type: none;
-    padding-left: 0;
-}
-
-ul li {
-    position: relative;
-    padding-left: 25px;
-    margin-bottom: 10px;
-}
-
-ul li:before {
-    content: '▸';
-    position: absolute;
-    left: 0;
-    color: #667eea;
-    font-weight: bold;
-}
+/* ========== Navigation & Intro ========== */
 
 .intro {
-    text-align: center;
-    color: #fff;
-    font-size: 1.15em;
-    margin-bottom: 50px;
-    background: rgba(255, 255, 255, 0.12);
-    backdrop-filter: blur(10px);
-    padding: 25px 30px;
-    border-radius: 16px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    margin: 0 16px 24px;
+    padding: 20px 24px;
+}
+
+.intro p {
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    margin: 8px 0;
 }
 
 .intro a {
-    color: #fff;
+    color: var(--primary-blue);
     text-decoration: none;
-    font-weight: 600;
-    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
-    transition: border-color 0.3s;
+    font-weight: 500;
+    padding: 0 6px;
 }
 
 .intro a:hover {
-    border-bottom-color: #fff;
+    text-decoration: underline;
 }
+
+/* ========== Exercise Container ========== */
 
 .esercizio {
-    background: #fff;
-    border-left: 5px solid #667eea;
-    padding: 35px;
-    margin: 30px 0;
-    border-radius: 16px;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
-    transition: all 0.3s ease;
-}
-
-.esercizio:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
-    border-left-color: #764ba2;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    margin: 16px;
+    padding: 24px;
 }
 
 .titolo-esercizio {
-    color: #1a202c;
-    font-size: 1.5em;
-    font-weight: 700;
-    margin-bottom: 25px;
+    color: var(--text-primary);
     display: flex;
     align-items: center;
-    gap: 15px;
-    letter-spacing: -0.3px;
-}
-
-.istruzioni {
-    color: #2d3748;
-    margin: 20px 0 30px 0;
-    padding: 25px;
-    background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
-    border-radius: 12px;
-    border-left: 4px solid #48bb78;
-    font-size: 1.02em;
-    line-height: 1.9;
-    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
-}
-
-.code-area {
-    background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
-    color: #e2e8f0;
-    padding: 30px;
-    border-radius: 12px;
-    font-family: 'Fira Code', 'Consolas', 'Monaco', monospace;
-    font-size: 0.95em;
-    line-height: 1.8;
-    overflow-x: auto;
-    border: 1px solid #4a5568;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
-    margin-top: 20px;
-}
-
-.output {
-    background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
-    color: white;
-    padding: 20px 25px;
-    margin: 20px 0;
-    border-radius: 12px;
+    gap: 12px;
+    font-size: 1.125rem;
     font-weight: 600;
-    font-size: 1.05em;
-    border-left: 5px solid #2c5282;
-    box-shadow: 0 4px 16px rgba(66, 153, 225, 0.3);
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-color);
 }
 
-code {
-    color: #e53e3e;
-    background: #fed7d7;
-    padding: 3px 8px;
-    border-radius: 6px;
-    font-weight: 600;
-    font-family: 'Fira Code', 'Consolas', monospace;
-    font-size: 0.9em;
-}
+/* ========== Difficulty Badges ========== */
 
 .difficolta {
     display: inline-flex;
     align-items: center;
-    padding: 10px 18px;
-    border-radius: 25px;
-    font-size: 0.8em;
-    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 500;
     text-transform: uppercase;
-    letter-spacing: 1.2px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    letter-spacing: 0.3px;
+    border: 1px solid;
 }
 
 .facile {
-    background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
-    color: #fff;
+    background: var(--success-bg);
+    color: var(--success-border);
+    border-color: #4ac26b;
 }
 
 .medio {
-    background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%);
-    color: #fff;
+    background: var(--warning-bg);
+    color: var(--warning-border);
+    border-color: #d4a72c;
 }
 
 .difficile {
-    background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
-    color: #fff;
+    background: var(--error-bg);
+    color: var(--error-border);
+    border-color: #ff8182;
 }
 
 .avanzato {
-    background: linear-gradient(135deg, #9f7aea 0%, #805ad5 100%);
-    color: #fff;
+    background: #fbefff;
+    color: #8250df;
+    border-color: #d8b9ff;
 }
+
+/* ========== Instructions ========== */
+
+.istruzioni {
+    background: var(--code-bg);
+    border: 1px solid var(--border-color);
+    border-left: 3px solid var(--primary-blue);
+    border-radius: 6px;
+    color: var(--text-primary);
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    margin: 16px 0;
+    padding: 16px 20px;
+}
+
+.istruzioni ul {
+    list-style-type: disc;
+    margin: 8px 0 8px 20px;
+    padding: 0;
+}
+
+.istruzioni ul li {
+    margin: 6px 0;
+    padding: 0;
+    color: var(--text-secondary);
+}
+
+.istruzioni strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+/* ========== Code Blocks ========== */
+
+.code-area {
+    background: var(--code-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    color: var(--text-primary);
+    font-family: 'SF Mono', 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin-top: 16px;
+    overflow-x: auto;
+    padding: 16px;
+    white-space: pre;
+}
+
+code {
+    background: var(--code-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 3px;
+    color: var(--text-primary);
+    font-family: 'SF Mono', 'Consolas', monospace;
+    font-size: 0.875rem;
+    padding: 2px 6px;
+}
+
+/* ========== Output Display ========== */
+
+.output {
+    background: #ddf4ff;
+    border: 1px solid #54aeff;
+    border-left: 3px solid var(--primary-blue);
+    border-radius: 6px;
+    color: var(--primary-blue);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    margin: 16px 0;
+    padding: 12px 16px;
+    font-family: 'SF Mono', 'Consolas', monospace;
+}
+
+.output::before {
+    content: '▸ Output: ';
+    font-weight: 600;
+    opacity: 0.8;
+}
+
+/* ========== Dividers & Messages ========== */
 
 hr {
     border: none;
-    height: 2px;
-    background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.4), transparent);
-    margin: 70px 0;
+    height: 1px;
+    background: var(--border-color);
+    margin: 48px 16px;
 }
 
 .final-message {
-    text-align: center;
-    font-size: 1.6em;
-    font-weight: 600;
-    color: #fff;
-    background: rgba(255, 255, 255, 0.15);
-    backdrop-filter: blur(10px);
-    padding: 40px;
-    border-radius: 16px;
-    margin-top: 60px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    background: var(--success-bg);
+    border: 1px solid #4ac26b;
+    border-left: 3px solid var(--success-border);
+    border-radius: 6px;
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 32px 16px;
+    padding: 20px 24px;
 }
 
-@media (max-width: 768px) {
-    body {
-        padding: 20px 15px;
-    }
+/* ========== Additional Elements ========== */
 
+.teoria {
+    background: #ddf4ff;
+    border: 1px solid #54aeff;
+    border-left: 3px solid var(--primary-blue);
+    padding: 16px 20px;
+    margin: 16px 0;
+    border-radius: 6px;
+    line-height: 1.7;
+}
+
+.domanda {
+    background: var(--warning-bg);
+    border: 1px solid #d4a72c;
+    border-left: 3px solid var(--warning-border);
+    padding: 16px 20px;
+    margin: 16px 0;
+    border-radius: 6px;
+}
+
+.risposta {
+    background: var(--success-bg);
+    border: 1px solid #4ac26b;
+    border-left: 3px solid var(--success-border);
+    padding: 16px 20px;
+    margin: 16px 0;
+    border-radius: 6px;
+    display: none;
+}
+
+.risposta.show {
+    display: block;
+}
+
+/* ========== Responsive Design ========== */
+
+@media (max-width: 768px) {
     h1 {
-        font-size: 2em;
+        font-size: 1.5rem;
+        padding: 16px 20px;
     }
 
     h2 {
-        font-size: 1.5em;
-        padding: 15px 20px;
+        font-size: 1.25rem;
+        padding: 12px 16px;
+        margin: 24px 12px 16px;
+    }
+
+    .intro {
+        margin: 0 12px 16px;
+        padding: 16px 20px;
     }
 
     .esercizio {
-        padding: 25px 20px;
+        margin: 12px;
+        padding: 16px;
     }
 
     .code-area {
-        padding: 20px;
-        font-size: 0.85em;
+        padding: 12px;
+        font-size: 0.8125rem;
+    }
+
+    .titolo-esercizio {
+        font-size: 1rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
+
+@media (min-width: 1400px) {
+    body {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+}
+
+/* ========== Print Styles ========== */
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .esercizio {
+        page-break-inside: avoid;
+        border: 1px solid #000;
+    }
+
+    .intro a {
+        color: #000;
+        text-decoration: underline;
     }
 }
