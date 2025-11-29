@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.intro {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.intro p {
+    font-size: 1.1em;
+    margin: 10px 0;
+}
+
+h2 {
+    color: white;
+    font-size: 1.8em;
+    margin: 40px 0 20px 0;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.domanda {
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    transition: transform 0.2s;
+}
+
+.domanda:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+.titolo-domanda {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #2d3748;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.7em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge.php {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+.badge.laravel {
+    background: linear-gradient(135deg, #f5576c, #f093fb);
+    color: white;
+}
+
+.testo-domanda {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    color: #4a5568;
+    line-height: 1.6;
+}
+
+.testo-domanda code {
+    background: #f7fafc;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: 'Fira Code', 'Consolas', monospace;
+    color: #e53e3e;
+    font-size: 0.95em;
+}
+
+.opzioni {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.opzione {
+    background: #f7fafc;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: 2px solid #e2e8f0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.05em;
+    color: #2d3748;
+}
+
+.opzione:hover {
+    background: #edf2f7;
+    border-color: #cbd5e0;
+    transform: translateX(5px);
+}
+
+.opzione.corretta {
+    background: linear-gradient(135deg, #48bb78, #38a169);
+    color: white;
+    border-color: #2f855a;
+    font-weight: bold;
+    animation: pulsa 0.5s ease;
+}
+
+.opzione.sbagliata {
+    background: linear-gradient(135deg, #f56565, #e53e3e);
+    color: white;
+    border-color: #c53030;
+    animation: shake 0.5s ease;
+}
+
+@keyframes pulsa {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.spiegazione {
+    background: linear-gradient(135deg, #e6fffa, #b2f5ea);
+    border-left: 4px solid #38b2ac;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    line-height: 1.6;
+    color: #234e52;
+}
+
+.spiegazione strong {
+    color: #1a5f5f;
+}
+
+.spiegazione code {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: 'Fira Code', 'Consolas', monospace;
+    color: #c53030;
+    font-size: 0.9em;
+}
+
+.final-message {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #2d3748;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.final-message p {
+    font-size: 0.9em;
+    margin-top: 10px;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.5), transparent);
+    margin: 50px auto;
+    max-width: 900px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8em;
+    }
+
+    h2 {
+        font-size: 1.4em;
+    }
+
+    .domanda {
+        padding: 20px;
+    }
+
+    .titolo-domanda {
+        font-size: 1.1em;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .testo-domanda {
+        font-size: 1em;
+    }
+
+    .opzione {
+        padding: 12px 15px;
+        font-size: 0.95em;
+    }
+
+    .final-message {
+        font-size: 1.2em;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "editor.autoClosingBrackets": "never",
+    "editor.autoClosingQuotes": "never",
+    "editor.autoClosingTags": true,
+    "editor.quickSuggestions": {
+        "other": "inline",
+        "comments": false,
+        "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.parameterHints.enabled": false,
+    "editor.wordBasedSuggestions": "off",
+    "editor.acceptSuggestionOnEnter": "on",
+    "editor.snippetSuggestions": "top",
+    "php.suggest.basic": false,
+    "html.suggest.html5": true,
+    "emmet.triggerExpansionOnTab": true,
+    "css.completion.completePropertyWithSemicolon": false,
+    "github.copilot.enable": {
+        "*": true,
+        "php": false
+    }
+}
