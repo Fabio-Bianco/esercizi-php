@@ -10,17 +10,19 @@
 
 <body>
 
-    <h1>PHP & Laravel Assessment Quiz</h1>
+<div class="container">
+    <h1>Quiz di Valutazione PHP & Laravel</h1>
     <div class="intro">
-        <p>Test your knowledge of PHP and Laravel fundamentals through multiple-choice questions. Click on answers to reveal explanations.</p>
+        <p>Testa le tue conoscenze di PHP e Laravel attraverso domande a risposta multipla. Clicca sulle risposte per vedere le spiegazioni.</p>
         <p>
-            <a href="bootcamp.php">← Bootcamp 1: PHP Functions</a> |
-            <a href="bootcamp2.php">Bootcamp 2: Laravel & OOP →</a>
+            <a href="index.html">← Home</a> |
+            <a href="bootcamp.php">Bootcamp 1: Funzioni PHP</a> |
+            <a href="bootcamp2.php">Bootcamp 2: Laravel & OOP</a>
         </p>
     </div>
 
     <!-- ========== SEZIONE PHP BASE ========== -->
-    <h2>Section 1: PHP Fundamentals</h2>
+    <h2>Sezione 1: Fondamenti PHP</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -148,7 +150,7 @@
     </div>
 
     <!-- ========== SEZIONE PHP OOP ========== -->
-    <h2>Section 2: Object-Oriented PHP</h2>
+    <h2>Sezione 2: PHP Orientato agli Oggetti</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -251,7 +253,7 @@
     </div>
 
     <!-- ========== SEZIONE LARAVEL ROUTING ========== -->
-    <h2>Section 3: Laravel Routing</h2>
+    <h2>Sezione 3: Laravel Routing</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -354,7 +356,7 @@
     </div>
 
     <!-- ========== SEZIONE ELOQUENT ORM ========== -->
-    <h2>Section 4: Eloquent ORM</h2>
+    <h2>Sezione 4: Eloquent ORM</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -610,7 +612,7 @@
     </div>
 
     <!-- ========== SEZIONE ARTISAN & MIGRATIONS ========== -->
-    <h2>Section 6: Artisan & Migrations</h2>
+    <h2>Sezione 6: Artisan & Migrations</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -713,7 +715,7 @@
     </div>
 
     <!-- ========== SEZIONE MIDDLEWARE & VALIDATION ========== -->
-    <h2>Section 7: Middleware & Validation</h2>
+    <h2>Sezione 7: Middleware e Validazione</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -816,7 +818,7 @@
     </div>
 
     <!-- ========== SEZIONE AVANZATA ========== -->
-    <h2>Section 8: Advanced Concepts</h2>
+    <h2>Sezione 8: Concetti Avanzati</h2>
 
     <div class="domanda">
         <div class="titolo-domanda">
@@ -948,9 +950,10 @@
         <strong>Quiz Completed!</strong> You have successfully answered all questions.
         <p style="margin-top: 12px;">Review the explanations to reinforce your understanding of PHP and Laravel concepts.</p>
     </div>
+</div>
 
     <script>
-        function mostraRisposta(elemento, èCorretta) {
+        function mostraRisposta(elemento, corretta) {
             // Trova il contenitore della domanda
             const domanda = elemento.closest('.domanda');
             const opzioni = domanda.querySelectorAll('.opzione');
@@ -978,6 +981,7 @@
             spiegazione.style.display = 'block';
         }
     </script>
+</div>
 
 </body>
 

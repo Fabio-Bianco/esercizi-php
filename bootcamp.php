@@ -10,15 +10,17 @@
 
 <body>
 
-    <h1>PHP Functions Bootcamp</h1>
+<div class="container">
+    <h1>Bootcamp Funzioni PHP</h1>
     <div class="intro">
         <p>Impara le basi delle funzioni PHP e della manipolazione degli array attraverso esercizi progressivi!</p>
         <p>
-            <a href="bootcamp2.php">Bootcamp 2: Laravel & OOP →</a> |
-            <a href="quiz.php">Practice Quiz</a>
+            <a href="index.html">← Home</a> |
+            <a href="bootcamp2.php">Bootcamp 2: Laravel & OOP</a> |
+            <a href="quiz.php">Quiz Pratico</a>
         </p>
     </div> <!-- ========== LIVELLO 1: BASI ========== -->
-    <h2>Level 1: Fundamentals</h2>
+    <h2>Livello 1: Fondamenti</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -151,8 +153,8 @@ echo $risultato;
 
     </div>
 
-    <!-- ========== LIVELLO 2: TIPO HINTING ========== -->
-    <h2>Level 2: Type Hinting</h2>
+    <!-- ========== LIVELLO 2: TYPE HINTING ========== -->
+    <h2>Livello 2: Type Hinting</h2>
     <div>
         💡 Perché tipizzare?
         ✅ VANTAGGI:
@@ -491,7 +493,7 @@ echo calcolaPrezzo(100, 10);
     </div>
 
     <!-- ========== LIVELLO 5: ARRAY ASSOCIATIVI ========== -->
-    <h2>Level 5: Associative Arrays</h2>
+    <h2>Livello 5: Array Associativi</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -554,7 +556,7 @@ echo calcolaPrezzo(100, 10);
     </div>
 
     <!-- ========== LIVELLO 6: FUNZIONI AVANZATE ========== -->
-    <h2>Level 6: Advanced Functions</h2>
+    <h2>Livello 6: Funzioni Avanzate</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -642,7 +644,7 @@ echo calcolaPrezzo(100, 10);
     </div>
 
     <hr>
-    <h2>Final Challenge: Student Management System</h2>
+    <h2>Sfida Finale: Sistema di Gestione Studenti</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">

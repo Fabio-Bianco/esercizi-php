@@ -9,18 +9,20 @@
 </head>
 
 <body>
-          
-    <h1>Laravel & Advanced PHP Bootcamp</h1>
+
+<div class="container">
+    <h1>Bootcamp Laravel e PHP Avanzato</h1>
     <div class="intro">
-        <p>Master Laravel framework and advanced PHP concepts including OOP, Eloquent ORM, Blade templates, and practical implementations.</p>
+        <p>Padroneggia il framework Laravel e i concetti avanzati di PHP: OOP, Eloquent ORM, Blade templates e implementazioni pratiche.</p>
         <p>
-            <a href="bootcamp.php">← Bootcamp 1: PHP Functions</a> |
-            <a href="quiz.php">Practice Quiz</a>
+            <a href="index.html">← Home</a> |
+            <a href="bootcamp.php">Bootcamp 1: Funzioni PHP</a> |
+            <a href="quiz.php">Quiz Pratico</a>
         </p>
     </div>
 
     <!-- ========== SEZIONE 1: PHP ORIENTATO AGLI OGGETTI (OOP) ========== -->
-    <h2>Section 1: Object-Oriented Programming</h2>
+    <h2>Sezione 1: Programmazione Orientata agli Oggetti</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -85,7 +87,7 @@
     </div>
 
     <!-- ========== SEZIONE 2: LARAVEL FONDAMENTI ========== -->
-    <h2>Section 2: Laravel Fundamentals</h2>
+    <h2>Sezione 2: Fondamenti di Laravel</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -156,7 +158,7 @@
     </div>
 
     <!-- ========== SEZIONE 3: ELOQUENT ORM ========== -->
-    <h2>Section 3: Eloquent ORM</h2>
+    <h2>Sezione 3: Eloquent ORM</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -226,7 +228,7 @@
     </div>
 
     <!-- ========== SEZIONE 4: BLADE TEMPLATES ========== -->
-    <h2>Section 4: Blade Templates</h2>
+    <h2>Sezione 4: Blade Templates</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -334,7 +336,7 @@
     </div>
 
     <!-- ========== SEZIONE 5: ESERCIZI PRATICI LARAVEL ========== -->
-    <h2>Section 5: Practical Laravel Exercises</h2>
+    <h2>Sezione 5: Esercizi Pratici Laravel</h2>
 
     <div class="esercizio">
         <div class="titolo-esercizio">
@@ -368,6 +370,7 @@
     <div class="final-message">
         🎓 Continua ad esercitarti! Laravel è potente ma richiede pratica costante!
     </div>
+</div>
 
 </body>
 
