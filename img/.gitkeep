@@ -1,0 +1,24 @@
+# Screenshots Directory
+
+Questa cartella contiene gli screenshot del progetto per il README.
+
+## Screenshot richiesti:
+
+- `homepage.png` - Homepage con course cards (1200x800)
+- `bootcamp1.png` - Bootcamp 1 - Funzioni PHP (1200x800)
+- `bootcamp2.png` - Bootcamp 2 - Laravel & OOP (1200x800)
+- `quiz.png` - Sistema Quiz con domande interattive (1200x800)
+
+## Come creare screenshot professionali:
+
+### Windows
+1. Apri la pagina nel browser (preferibilmente Chrome/Edge)
+2. Premi F12 per aprire DevTools
+3. Clicca l'icona device mode (Ctrl+Shift+M)
+4. Seleziona "Responsive" e imposta 1200x800
+5. Clicca sui 3 puntini → "Capture screenshot"
+
+### Alternative
+- Windows Snipping Tool (Win + Shift + S)
+- Browser Extensions: Awesome Screenshot, Fireshot
+- Online: screely.com per mockup con frame

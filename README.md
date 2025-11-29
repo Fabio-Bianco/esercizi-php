@@ -10,11 +10,21 @@ Una piattaforma interattiva per l'apprendimento di PHP e Laravel, con esercizi p
 
 ## 📸 Screenshot
 
-![Bootcamp PHP](https://via.placeholder.com/800x400/667eea/ffffff?text=Bootcamp+PHP+Screenshot)
-*Bootcamp 1 - Esercizi progressivi sulle funzioni PHP*
+### Homepage
+![Homepage](img/homepage.png)
+*Homepage con navigazione tra i tre percorsi formativi*
 
-![Quiz Interattivi](https://via.placeholder.com/800x400/667eea/ffffff?text=Quiz+Screenshot)
-*Sistema di quiz interattivi con feedback immediato*
+### Bootcamp 1 - Funzioni PHP
+![Bootcamp PHP](img/bootcamp1.png)
+*25+ esercizi progressivi su 6 livelli di difficoltà con output interattivo*
+
+### Bootcamp 2 - Laravel & OOP
+![Bootcamp Laravel](img/bootcamp2.png)
+*Teoria ed esercizi pratici su OOP, Eloquent, Blade e routing*
+
+### Sistema Quiz
+![Quiz Interattivi](img/quiz.png)
+*35 domande con feedback immediato e spiegazioni dettagliate*
 
 ## ✨ Features
 
